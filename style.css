@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.fundo{
+    background-image: url(img/fundo.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body{
+    background-color: palevioletred;
+}
+
+header{
+    height: 150px;
+    background-color: rgb(116, 116, 226);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    font-size: 20px;
+    font-family: "Gothic A1", sans-serif;
+}
+
+.logo p{
+    color: white;
+}
+
+.logo .texto-destaque{
+    color: red;
+}
+
+nav{
+    display: flex;
+    gap: 60px;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+nav a:hover{
+    color: red;
+}
